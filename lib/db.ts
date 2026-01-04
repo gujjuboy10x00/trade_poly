@@ -1,11 +1,11 @@
 import { MongoClient, Db, Collection } from 'mongodb';
 
-if (!process.env.MONGODB_URI) {
-  throw new Error('Please add your Mongo URI to .env.local');
-}
-
-const uri = process.env.MONGODB_URI;
+const uri = process.env.MONGODB_URI || 'mongodb://localhost:27017';
 const options = {};
+
+if (!process.env.MONGODB_URI && process.env.NODE_ENV !== 'production') {
+  console.warn('Warning: MONGODB_URI not set. Using default localhost URI for build.');
+}
 
 let client: MongoClient;
 let clientPromise: Promise<MongoClient>;

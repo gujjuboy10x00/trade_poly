@@ -72,7 +72,7 @@ export default function SettingsPage() {
             Trading Configuration
           </h1>
           <p className="text-gray-600 dark:text-gray-400">
-            Configure your bot's trading parameters and risk management settings
+            Configure your bot&apos;s trading parameters and risk management settings
           </p>
         </div>
 

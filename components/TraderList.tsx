@@ -187,7 +187,7 @@ export default function TraderList() {
         </div>
       ) : traders.length === 0 ? (
         <p className="text-gray-500 dark:text-gray-400 text-center py-8">
-          No traders added yet. Click "Add Trader" to get started.
+          No traders added yet. Click &quot;Add Trader&quot; to get started.
         </p>
       ) : (
         <div className="space-y-2 max-h-96 overflow-y-auto">

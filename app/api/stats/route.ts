@@ -38,7 +38,6 @@ export async function GET() {
       totalTrades,
       wins,
       winRate: parseFloat(winRate.toFixed(2)),
-      totalTrades,
       totalPnL: parseFloat(totalPnL.toFixed(2)),
       avgROI: parseFloat(avgROI.toFixed(2)),
       openPositions,

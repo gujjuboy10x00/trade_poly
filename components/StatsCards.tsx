@@ -6,12 +6,14 @@ import { formatCurrency, formatPercentage } from '@/lib/utils';
 interface StatsCardsProps {
   stats: {
     totalTrades?: number;
+    wins?: number;
     winRate?: number;
     totalPnL?: number;
     avgROI?: number;
     openPositions?: number;
     totalExposure?: number;
     activeTraders?: number;
+    totalTraders?: number;
     recentPnL?: number;
   } | null;
 }
